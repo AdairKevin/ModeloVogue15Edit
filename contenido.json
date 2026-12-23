@@ -4,7 +4,7 @@
     "titulo": "Invitación Digital"
   },
   "evento": {
-    "inicio": "2027-06-25T17:00",
+    "inicio": "2027-03-20T17:00",
     "duracionHoras": 6,
     "tituloCalendario": "Mis XV",
     "detallesCalendario": "Te esperamos para celebrar mi gran día.",
@@ -29,7 +29,7 @@
   ],
   "cuentaRegresiva": {
     "dia": "SABADO",
-    "fecha": "JUNIO 25, 2027",
+    "fecha": "MARZO 20, 2027",
     "titulo": "Solo faltan:",
     "dias": "Dias",
     "horas": "Hrs",
@@ -38,14 +38,14 @@
   },
   "calendario": {
     "etiqueta": "SAVE THE DATE",
-    "titulo": "JUNIO 2027",
+    "titulo": "MARZO 2027",
     "diasSemana": ["LUN", "MAR", "MIE", "JUE", "VIE", "SAB", "DOM"],
     "boton": "ADD TO CALENDAR"
   },
   "historia": {
     "categoria": "ARTÍCULO PRINCIPAL",
     "titulo": "Un nuevo capítulo comienza",
-    "subtitulo": "Edición Especial · Junio 2027",
+    "subtitulo": "Edición Especial · Marzo 2027",
     "foto": "assets/img/fotos/foto2.jpg",
     "fotoAlt": "Sesión editorial de NYAH",
     "pieDeFoto": "NYAH · Fotografía oficial para la Edición XV · Primavera 2027",
@@ -92,7 +92,7 @@
         "lugar": "Parroquia San José",
         "datos": [
           { "etiqueta": "BOARDING", "valor": "05:00 PM" },
-          { "etiqueta": "DATE", "valor": "05 SEPT 2026" },
+          { "etiqueta": "DATE", "valor": "20 MAR 2027" },
           { "etiqueta": "DRESS CODE", "valor": "FORMAL" }
         ],
         "mapa": "#",
@@ -104,7 +104,7 @@
         "lugar": "Jardín Magnolia",
         "datos": [
           { "etiqueta": "BOARDING", "valor": "07:00 PM" },
-          { "etiqueta": "DATE", "valor": "05 SEPT 2026" },
+          { "etiqueta": "DATE", "valor": "20 MAR 2027" },
           { "etiqueta": "DRESS CODE", "valor": "FORMAL" }
         ],
         "mapa": "#",
@@ -147,10 +147,14 @@
     "nota": "y forma parte de nuestra edición especial."
   },
   "footer": {
-    "etiqueta": "INVITACIÓN DIGITAL",
-    "texto": "Diseñada con intención por",
-    "marca": "MIRAI",
-    "link": "#",
-    "subtitulo": "CREATIVE STUDIO"
+    "texto": "Invitación diseñada por",
+    "marca": "Mirai Contenido Digital",
+    "frase": "El futuro conecta.",
+    "whatsapp": "https://wa.me/525582932796?text=%C2%A1Hola%2C%20Mirai!%20Vi%20una%20invitaci%C3%B3n%20del%20modelo%20Vogue%2015%20Edit%20y%20me%20gustar%C3%ADa%20una%20as%C3%AD.",
+    "whatsappTexto": "Quiero una invitación así",
+    "instagram": "https://www.instagram.com/mirai.cdigital/",
+    "facebook": "https://www.facebook.com/profile.php?id=61568997140138",
+    "tiktok": "https://www.tiktok.com/@mirai_contenidodigital",
+    "anio": "© 2026"
   }
 }
